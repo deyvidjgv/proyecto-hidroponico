@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>
+    Cultivos Hidropónicos - Ejercicio Práctico de Manipulación del DOM
+  </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header id="header">
+    <!-- al hacer scroll se pondra transparente el header -->
+    <div class="logo">
+      <a href="#hidroponia" title="Inicio">
+        <img src="img/logo.png" alt="logo" width="60" />
+      </a>
+      <h1>Cultivos Hidropónicos</h1>
+    </div>
+
+    <nav>
+      <ul>
+        <li>
+          <a href="#hidroponia" title="Inicio">
+            Inicio
+          </a>
+        </li>
+        <li>
+          <a href="#portafolio" title="Materiales">
+            Materiales
+          </a>
+        </li>
+        <li>
+          <a href="#tarjeta" title="Pasos">
+            Pasos
+          </a>
+        </li>
+        <li>
+          <a href="#contacto" title="Contacto">
+            Contacto
+          </a>
+        </li>
+        <li>
+          <a href="#tienda" title="Tienda">
+            Tienda
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Introducción -->
+    <section id="intro">
+      <!-- a travez del javascrip actualizare el diseño de la seccion introduccion -->
+      <div>
+        <h3>¿Qué es un cultivo hidropónico?</h3>
+        <p>
+          Un cultivo hidropónico es una forma de cultivar plantas sin usar tierra.
+        </p>
+      </div>
+
+      <div>
+        <h2>¿Cómo funciona?</h2>
+        <p>
+          - Las raíces de las plantas están en agua, arena, grava, perlita,
+          fibra de coco u otro sustrato inerte que solo sirve de soporte.
+          <br />
+          - Se usa una solución nutritiva que aporta minerales como nitrógeno,
+          fósforo, potasio, calcio, etc.
+        </p>
+      </div>
+
+      <div>
+        <h2>Ventajas de la hidroponía</h2>
+        <p>
+          - No necesita tierra.
+          <br />
+          - Ahorra hasta 90% de agua.
+          <br />
+          - Produce más rápido que en suelo tradicional.
+          <br />
+          - Controla mejor plagas y enfermedades.
+          <br />
+          - Se puede cultivar en espacios pequeños (azoteas,
+          balcones,interiores).
+        </p>
+      </div>
+    </section>
+
+    <!-- Slider de materiales -->
+    <section id="portafolio">
+      <h2>A continuación te enseñaremos algunos materiales necesarios</h2>
+      <div class="slider">
+        <ul>
+          <li>
+            <img src="carrusel/botella.png" alt="botella" />
+            <p>Botella de plástico</p>
+          </li>
+          <li>
+            <img src="carrusel/recipiente.png" alt="recipiente" />
+            <p>Un pequeño recipiente (de yogurt en este caso)</p>
+          </li>
+          <li>
+            <img src="carrusel/gancho.jpg" alt="gancho" />
+            <p>Un par de ganchos para ropa</p>
+          </li>
+          <li>
+            <img src="carrusel/lapicero.jpg" alt="lapicero" />
+            <p>Un pequeño tubo (en este caso un lapicero)</p>
+          </li>
+          <li>
+            <img src="carrusel/cautin.jpg" alt="cautín" />
+            <p>Cautín o soldador de cable</p>
+          </li>
+          <li>
+            <img src="carrusel/pega.jpg" alt="silicona" />
+            <p>Silicona</p>
+          </li>
+          <li>
+            <img src="carrusel/trapo.jpg" alt="trapo" />
+            <p>Trapo negro</p>
+          </li>
+          <li>
+            <img src="carrusel/abono.jpg" alt="abono líquido" />
+            <p>Abono líquido</p>
+          </li>
+          <li>
+            <img src="carrusel/arcilla.png" alt="arcilla expandida" />
+            <p>Arcilla expandida</p>
+          </li>
+          <li>
+            <img src="carrusel/brote.jpg" alt="brote" />
+            <p>Brote</p>
+          </li>
+        </ul>
+      </div>
+      <div class="slider-buttons">
+        <button id="anterior" class="slider-button">Anterior</button>
+        <button id="siguiente" class="slider-button">Siguiente</button>
+      </div>
+    </section>
+
+    <section id="tarjeta">
+      <h2>Paso a paso: Cómo hacer tu cultivo hidropónico</h2>
+
+      <div class="card-container">
+        <div class="card">
+          <h3>PASO 1</h3>
+          <p>
+            Con ayuda del cautín o unas tijeras, perfora un orificio para
+            colocar el recipiente pequeño.
+          </p>
+          <img src="img/paso1.png" alt="Paso 1" data-full="img/paso1.png" />
+        </div>
+
+        <div class="card">
+          <h3>PASO 2</h3>
+          <p>Pega los ganchos para evitar que el cultivo gire.</p>
+          <img src="img/paso2.png" alt="Paso 2" data-full="img/paso2.png" />
+        </div>
+
+        <div class="card">
+          <h3>PASO 3</h3>
+          <p>
+            Inserta un tubo (como un lapicero sin mina) para oxigenar el agua.
+          </p>
+          <img src="img/paso3.png" alt="Paso 3" data-full="img/paso3.png" />
+        </div>
+
+        <div class="card">
+          <h3>PASO 4</h3>
+          <p>
+            Haz pequeños agujeros de 3 a 4 mm en el recipiente pequeño para
+            permitir el paso del agua.
+          </p>
+          <img src="img/paso4.png" alt="Paso 4" data-full="img/paso4.png" />
+        </div>
+
+        <div class="card">
+          <h3>PASO 5</h3>
+          <p>
+            Llena el recipiente con arcilla expandida e introduce el brote de
+            lechuga con raíces limpias.
+          </p>
+          <img src="img/paso5.png" alt="Paso 5" data-full="img/paso5.png" />
+        </div>
+
+        <div class="card">
+          <h3>PASO 6</h3>
+          <p>Agrega agua y abono líquido a la botella grande.</p>
+          <img src="img/paso6.png" alt="Paso 6" data-full="img/paso6.png" />
+        </div>
+
+        <div class="card">
+          <h3>PASO 7</h3>
+          <p>Cubre el cultivo con el trapo negro y colócalo al sol.</p>
+          <img src="img/paso7.png" alt="Paso 7" data-full="img/paso7.png" />
+        </div>
+
+        <div class="card">
+          <h3>PASO 8</h3>
+          <p>Cambia el agua con abono cada 20 días.</p>
+          <img src="img/paso8.png" alt="Paso 8" data-full="img/paso8.png" />
+        </div>
+
+        <div class="card">
+          <h3>PASO 9</h3>
+          <p>
+            Después de 40 días, podrás cosechar y disfrutar tu cultivo
+            hidropónico casero.
+          </p>
+          <img src="img/final.png" alt="Paso 9" data-full="img/final.png" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox DEBE ESTAR FUERA -->
+    <div id="lightbox" class="lightbox">
+      <img id="lightbox-img" />
+    </div>
+  <section id="tienda"></section>
+
+    <!-- Formulario de contacto -->
+    <!-- se aplica una validacion al campo de contacto -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>
+        Si deseas más información sobre el cultivo hidropónico o quieres
+        compartir tu experiencia, escríbenos al correo:
+      </p>
+
+      <form action="#" method="post">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" />
+        <br />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Escribe tu correo" />
+        <br />
+
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono" placeholder="Número de contacto" />
+        <br />
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..."></textarea>
+        <br />
+
+        <button type="submit" id="boton">
+          Enviar
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Cultivo Hidropónico - Todos los derechos reservados.</p>
+    <p>Correo: deyvid@example.com</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
